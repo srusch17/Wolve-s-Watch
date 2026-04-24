@@ -1,0 +1,9 @@
+name,position,starter,status,ppg,rpg,apg
+Anthony Edwards,SG,true,ACTIVE,28.8,5.9,4.8
+Jaden McDaniels,SF,true,ACTIVE,12.4,4.2,1.7
+Julius Randle,PF,true,ACTIVE,20.8,7.0,4.4
+Rudy Gobert,C,true,QUESTIONABLE,12.1,11.0,1.8
+Mike Conley,PG,false,ACTIVE,8.1,2.6,4.4
+Donte DiVincenzo,PG,true,ACTIVE,12.9,3.8,3.8
+Naz Reid,C,false,ACTIVE,14.6,6.3,2.4
+Nickeil Alexander-Walker,SG,false,ACTIVE,8.7,2.5,2.7

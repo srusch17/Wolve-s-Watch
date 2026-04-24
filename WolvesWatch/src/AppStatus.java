@@ -1,0 +1,10 @@
+public enum AppStatus {
+    IDLE,
+    FETCHING_DATA,
+    GAME_DAY,
+    LINEUP_CHANGED,
+    STATS_UPDATED,
+    ALERT_GENERATED,
+    SAVED_TO_FILE,
+    ERROR
+}

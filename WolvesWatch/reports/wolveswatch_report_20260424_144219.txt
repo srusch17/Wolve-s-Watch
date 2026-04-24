@@ -1,0 +1,26 @@
+WolvesWatch Report
+==================
+Current App Status: IDLE
+
+Starting Five:
+Anthony Edwards          SG  Starter: true  Status: ACTIVE       PPG: 29.3  RPG: 6.0   APG: 5.0  
+Jaden McDaniels          SF  Starter: true  Status: ACTIVE       PPG: 12.5  RPG: 4.3   APG: 1.7  
+Julius Randle            PF  Starter: true  Status: ACTIVE       PPG: 21.2  RPG: 7.2   APG: 4.5  
+Donte DiVincenzo         PG  Starter: true  Status: ACTIVE       PPG: 13.4  RPG: 3.9   APG: 4.0  
+Naz Reid                 C   Starter: true  Status: ACTIVE       PPG: 15.1  RPG: 6.7   APG: 2.5  
+
+Alerts:
+[2026-04-24 14:11:09] Mike Conley is no longer listed as a starter.
+[2026-04-24 14:11:09] Donte DiVincenzo has been added to the starting five.
+[2026-04-24 14:11:09] Anthony Edwards increased scoring average by 1.2 PPG.
+[2026-04-24 14:11:09] Rudy Gobert status changed from ACTIVE to QUESTIONABLE.
+[2026-04-24 14:11:09] Donte DiVincenzo increased scoring average by 1.2 PPG.
+[2026-04-24 14:11:09] Daily player stats have been updated.
+[2026-04-24 14:12:07] Rudy Gobert is no longer listed as a starter.
+[2026-04-24 14:12:07] Naz Reid has been added to the starting five.
+[2026-04-24 14:12:07] Rudy Gobert status changed from QUESTIONABLE to OUT.
+[2026-04-24 14:12:07] Daily player stats have been updated.
+[2026-04-24 14:12:12] No newer daily data available. App remains on current data.
+[2026-04-24 14:33:30] No newer daily data available. App remains on current data.
+[2026-04-24 14:33:39] No newer daily data available. App remains on current data.
+[2026-04-24 14:33:44] No newer daily data available. App remains on current data.
